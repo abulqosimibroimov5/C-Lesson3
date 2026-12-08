@@ -52,3 +52,14 @@ n /= 10;
 }
 return sum;
 }
+//Zadacha2
+
+static int Add(int a, int b)
+{
+    return a + b;
+}
+
+int a = 10;
+int b = 5;
+
+Console.WriteLine(Add(a, b));
